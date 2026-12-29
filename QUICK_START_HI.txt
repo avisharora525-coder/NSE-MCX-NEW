@@ -1,0 +1,16 @@
+AJS NIFTY AI PRO — QUICK START (WINDOWS 11)
+
+1. ZIP को नया folder बनाकर Extract करें।
+2. Node.js 18 या नया install करें।
+3. START_AJS_TRADING.bat पर double-click करें। पहली बार npm packages install होंगे।
+4. Browser में http://localhost:3000 खुलेगा।
+5. Settings खोलें, अपना Upstox daily access token paste करें और Verify & Save दबाएं।
+6. Dashboard में केवल NIFTY 50 Index और NIFTY Options का data दिखेगा।
+
+DATA DISPLAY ONLY:
+- NIFTY LTP, daily change, trend और technical scores
+- RSI, EMA 9/21/50, VWAP, volume ratio
+- Nearest expiry ATM CE/PE, OI, ΔOI, PCR और ATM±2 strikes
+- Previous day/today range और pivot S3–R3
+
+सुरक्षा: ZIP में कोई broker token या .env शामिल नहीं है। Real orders disabled हैं। India VIX Upstox index quote से आता है। OI change अगली snapshot के बाद उपलब्ध होगा।
